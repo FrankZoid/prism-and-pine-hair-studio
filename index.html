@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prism & Pine Hair Studio is a friendly neighborhood salon in Richmond, Virginia offering haircuts, color, highlights, blowouts, treatments, and styling for all hair types.">
+  <title>Prism & Pine Hair Studio | Salon in Richmond, VA</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="images/prism-pine-exterior.jpg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="assets/index.css?v=12">
+</head>
+<body>
+
+  <!-- Sticky Header & Navigation -->
+  <header class="main-header" id="main-header">
+    <!-- Top Utility Bar for Mobile Click-to-Call -->
+    <div class="top-utility-bar">
+      <div class="top-utility-container">
+        <span class="top-utility-location"><i class="fa-solid fa-location-dot"></i> Richmond, VA</span>
+        <a href="tel:+18045554381" class="top-utility-phone"><i class="fa-solid fa-phone"></i> Call: (804) 555-4381</a>
+      </div>
+    </div>
+    <div class="header-container">
+      <a href="#hero" class="logo-link" id="logo-nav-link">
+        <span class="brand-name">Prism & Pine</span>
+      </a>
+      
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" id="desktop-nav">
+        <ul>
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#booking" class="nav-link">Booking</a></li>
+          <li><a href="#hours" class="nav-link">Hours</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- CTA Book Button -->
+      <div class="header-cta">
+        <a href="https://www.vagaro.com/prismandpinehairstudio" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer" id="header-book-btn">Book Now</a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay Navigation -->
+  <div class="mobile-nav-overlay" id="mobile-nav-overlay">
+    <nav class="mobile-nav" id="mobile-nav">
+      <ul>
+        <li><a href="#hero" class="mobile-nav-link">Home</a></li>
+        <li><a href="#services" class="mobile-nav-link">Services</a></li>
+        <li><a href="#gallery" class="mobile-nav-link">Gallery</a></li>
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#booking" class="mobile-nav-link">Booking</a></li>
+        <li><a href="#hours" class="mobile-nav-link">Hours</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact & Location</a></li>
+        <li class="mobile-nav-cta">
+          <a href="https://www.vagaro.com/prismandpinehairstudio" class="btn btn-primary w-full" target="_blank" rel="noopener noreferrer">Book an Appointment</a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="hero-background-image" style="background-image: url('images/prism-pine-exterior.jpg');"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-container container">
+        <div class="hero-content">
+          <span class="hero-label">Richmond, Virginia</span>
+          <h1 class="hero-title">Modern Cuts, Color, and Everyday Confidence</h1>
+          <p class="hero-subheadline">Prism & Pine Hair Studio is a friendly neighborhood salon in Richmond, Virginia offering haircuts, color, highlights, blowouts, treatments, and styling for a range of hair types.</p>
+          <p class="hero-intro">Whether you are booking a routine trim, refreshing your color, or getting ready for a special occasion, our stylists make the process comfortable, clear, and easy.</p>
+          <div class="hero-actions">
+            <a href="https://www.vagaro.com/prismandpinehairstudio" class="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer" id="hero-primary-cta">Book an Appointment</a>
+            <a href="#services" class="btn btn-outline btn-lg" id="hero-secondary-cta">View Services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Services Section -->
+    <section class="services-section section-padding" id="services">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Our Menu</span>
+          <h2 class="section-title">Salon Services</h2>
+          <p class="section-subtitle">From everyday haircuts and blowouts to dimensional color, highlights, gloss treatments, and special occasion styling, Prism & Pine Hair Studio offers salon services designed around your hair, schedule, and goals.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Category 1: Haircuts & Styling -->
+          <div class="service-category-card">
+            <div class="category-header">
+              <div class="category-icon-wrapper">
+                <i class="fa-solid fa-scissors"></i>
+              </div>
+              <h3 class="category-title">Haircuts & Styling</h3>
+            </div>
+            <div class="service-list">
+              <div class="service-item">
+                <div class="service-title-price">
+                  <span class="service-name">Women's Haircut</span>
+                  <span class="service-price">Starting at $65</span>
+                </div>
+                <p class="service-description">Consultation, shampoo, cut, and style.</p>
+              </div>
+              <div class="service-item">
+                <div class="service-title-price">
+                  <span class="service-name">Men's Haircut</span>
+                  <span class="service-price">Starting at $42</span>
+                </div>
+                <p class="service-description">Consultation, cut, and finish.</p>
+              </div>
+              <div class="service-item">
+                <div class="service-title-price">
+                  <span class="service-name">Children's Haircut</span>
+                  <span class="service-price">Starting at $30</span>
+                </div>
+                <p class="service-description">Simple haircut for children 12 and under.</p>
+              </div>
+              <div class="service-item">
+                <div class="service-title-price">
+                  <span class="service-name">Blowout</span>
+                  <span class="service-price">Starting at $45</span>
+                </div>
+                <p class="service-description">Shampoo and finished blow-dry style.</p>
+              </div>
+              <div class="service-item">
+                <div class="service-title-price">
+                  <span class="service-name">Special Occasion Styling</span>
+                  <span class="service-price">Starting at $85</span>
+                </div>
+                <p class="service-description">Formal styling for events, photos, weddings, or celebrations.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: Color & Highlights -->
+          <div class="service-category-card">
+            <div class="category-header">
+              <div class="category-icon-wrapper">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+              </div>
+              <h3 class="category-title">Color & Highlights</h3>
+            </div>
+            <div class="service-list">
+              <div class="service-item">
+                <div class="service-title-price">
+                  <span class="service-name">Root Touch-Up</span>
+                  <span class="service-price">Starting at $85</span>
+                </div>
+                <p class="service-description">Color retouch for new growth.</p>
+              </div>
+              <div class="service-item">
+                <div class="service-title-price">
+                  <span class="service-name">All-Over Color</span>
+                  <span class="service-price">Starting at $120</span>
+                </div>
+                <p class="service-description">Single-process color from roots to ends.</p>
+              </div>
+              <div class="service-item">
+                <div class="service-title-price">
+                  <span class="service-name">Partial Highlight</span>
+                  <span class="service-price">Starting at $135</span>
+                </div>
+                <p class="service-description">Dimensional highlights around the face and crown.</p>
+              </div>
+              <div class="service-item">
+                <div class="service-title-price">
+                  <span class="service-name">Full Highlight</span>
+                  <span class="service-price">Starting at $185</span>
+                </div>
+                <p class="service-description">Full-head highlighting for brighter overall dimension.</p>
+              </div>
+              <div class="service-item">
+                <div class="service-title-price">
+                  <span class="service-name">Balayage or Lived-In Color</span>
+                  <span class="service-price">Starting at $220</span>
+                </div>
+                <p class="service-description">Soft, dimensional color with a lower-maintenance grow-out.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: Treatments -->
+          <div class="service-category-card">
+            <div class="category-header">
+              <div class="category-icon-wrapper">
+                <i class="fa-solid fa-sparkles"></i>
+              </div>
+              <h3 class="category-title">Treatments</h3>
+            </div>
+            <div class="service-list">
+              <div class="service-item">
+                <div class="service-title-price">
+                  <span class="service-name">Gloss or Toner</span>
+                  <span class="service-price">Starting at $45</span>
+                </div>
+                <p class="service-description">Adds shine, refreshes tone, or softens unwanted warmth.</p>
+              </div>
+              <div class="service-item">
+                <div class="service-title-price">
+                  <span class="service-name">Deep Conditioning Treatment</span>
+                  <span class="service-price">Starting at $35</span>
+                </div>
+                <p class="service-description">Moisturizing treatment for dry or stressed hair.</p>
+              </div>
+              <div class="service-item">
+                <div class="service-title-price">
+                  <span class="service-name">Smoothing Treatment</span>
+                  <span class="service-price">Starting at $175</span>
+                </div>
+                <p class="service-description">Helps reduce frizz and improve manageability.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Consultation & Pricing Notes -->
+        <div class="services-info-box">
+          <div class="info-content">
+            <div class="info-icon">
+              <i class="fa-solid fa-circle-info"></i>
+            </div>
+            <div class="info-text">
+              <p class="mb-0"><strong>Please Note:</strong> Service pricing is shown as a starting point. Final pricing may vary by stylist, hair length, texture, service time, product needs, complexity, and color goals. A consultation helps confirm the right service and final price before work begins.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Downloadable PDF services guide -->
+        <div class="services-download-wrapper text-center">
+          <a href="docs/services.pdf" class="btn btn-outline" download id="services-pdf-download">
+            <i class="fa-solid fa-file-pdf icon-left"></i> Download Our Services & Pricing Guide (PDF)
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- 4. Gallery Section -->
+    <section class="gallery-section section-padding" id="gallery">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Lookbook</span>
+          <h2 class="section-title">Salon Gallery</h2>
+          <p class="section-subtitle">Browse a few sample looks showing cuts, color, styling, and the salon environment.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <!-- Photo 1: Storefront -->
+          <figure class="gallery-item" data-index="0">
+            <img src="images/prism-pine-exterior.jpg" alt="Prism & Pine Hair Studio exterior storefront in Richmond, VA" class="gallery-img">
+            <figcaption class="gallery-overlay">
+              <div class="overlay-content">
+                <span class="look-category">Salon Exterior</span>
+                <h4 class="look-title">Friendly Neighborhood Storefront</h4>
+                <div class="zoom-icon"><i class="fa-solid fa-expand"></i></div>
+              </div>
+            </figcaption>
+          </figure>
+
+          <!-- Photo 2: Interior -->
+          <figure class="gallery-item" data-index="1">
+            <img src="images/prism-pine-interior.jpg" alt="Modern hair styling stations and interior of Prism & Pine salon" class="gallery-img">
+            <figcaption class="gallery-overlay">
+              <div class="overlay-content">
+                <span class="look-category">Salon Interior</span>
+                <h4 class="look-title">Modern & Organized Stations</h4>
+                <div class="zoom-icon"><i class="fa-solid fa-expand"></i></div>
+              </div>
+            </figcaption>
+          </figure>
+
+          <!-- Photo 3: Stylist Working -->
+          <figure class="gallery-item" data-index="2">
+            <img src="images/prism-pine-stylist-working.jpg" alt="Stylist working with client in chair on styling cut" class="gallery-img">
+            <figcaption class="gallery-overlay">
+              <div class="overlay-content">
+                <span class="look-category">Styling</span>
+                <h4 class="look-title">Dedicated Styling in Progress</h4>
+                <div class="zoom-icon"><i class="fa-solid fa-expand"></i></div>
+              </div>
+            </figcaption>
+          </figure>
+
+          <!-- Photo 4: Haircut / Styling -->
+          <figure class="gallery-item" data-index="3">
+            <img src="images/prism-pine-styling.jpg" alt="Precision hair trim and styling blowout session" class="gallery-img">
+            <figcaption class="gallery-overlay">
+              <div class="overlay-content">
+                <span class="look-category">Services</span>
+                <h4 class="look-title">Precision Cut & Style</h4>
+                <div class="zoom-icon"><i class="fa-solid fa-expand"></i></div>
+              </div>
+            </figcaption>
+          </figure>
+
+          <!-- Photo 5: Color Result -->
+          <figure class="gallery-item" data-index="4">
+            <img src="images/prism-pine-color.jpg" alt="Beautiful dimensional lived-in color and highlights" class="gallery-img">
+            <figcaption class="gallery-overlay">
+              <div class="overlay-content">
+                <span class="look-category">Cuts & Color</span>
+                <h4 class="look-title">Dimensional Lived-in Color</h4>
+                <div class="zoom-icon"><i class="fa-solid fa-expand"></i></div>
+              </div>
+            </figcaption>
+          </figure>
+
+          <!-- Photo 6: Blowout / Finished Style -->
+          <figure class="gallery-item" data-index="5">
+            <img src="images/prism-pine-finished-style.jpg" alt="Finished professional styling blowout result" class="gallery-img">
+            <figcaption class="gallery-overlay">
+              <div class="overlay-content">
+                <span class="look-category">Blowouts</span>
+                <h4 class="look-title">Elegant Finished Blowout</h4>
+                <div class="zoom-icon"><i class="fa-solid fa-expand"></i></div>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. About Section -->
+    <section class="about-section section-padding" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image-wrapper">
+            <img src="images/prism-pine-interior.jpg" alt="Prism & Pine Salon Atmosphere" class="about-img">
+            <div class="about-experience-badge">
+              <span class="exp-number">100%</span>
+              <span class="exp-text">Focused on You</span>
+            </div>
+          </div>
+          <div class="about-content">
+            <span class="section-tag">About Our Studio</span>
+            <h2 class="section-title">Thoughtful Consultations, Comfortable Service, Polished Results</h2>
+            <div class="about-paragraphs">
+              <p class="lead-text">Prism & Pine Hair Studio is a neighborhood salon built around thoughtful consultations, comfortable service, and polished results. We focus on helping clients feel heard before the service begins and confident when they leave the chair.</p>
+              <p>Prism & Pine Hair Studio was founded as a relaxed, professional salon where clients can get practical guidance, modern services, and approachable style. Our team focuses on clear communication, healthy hair, and results that fit everyday life.</p>
+            </div>
+            
+            <!-- Gift Cards callout -->
+            <div class="gift-card-box">
+              <div class="gift-card-icon">
+                <i class="fa-solid fa-gift"></i>
+              </div>
+              <div class="gift-card-text">
+                <h4>Gift Cards Available</h4>
+                <p>Gift cards are available for haircuts, color services, blowouts, treatments, and special occasions. Please call the salon at <strong style="white-space: nowrap;">(804) 555-4381</strong> or ask at the front desk to purchase.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Booking Section -->
+    <section class="booking-section section-padding text-center" id="booking">
+      <div class="booking-bg-image" style="background-image: url('images/prism-pine-styling.jpg');"></div>
+      <div class="booking-overlay"></div>
+      <div class="container booking-container">
+        <div class="booking-card">
+          <span class="section-tag sage-tag">Appointments</span>
+          <h2 class="section-title text-white">Book Your Visit</h2>
+          
+          <div class="booking-copy">
+            <p class="lead-text">Appointments are recommended so each client has enough time for a consultation and the right service. Walk-ins are welcome when a stylist is available.</p>
+          </div>
+          
+          <div class="booking-action">
+            <a href="https://www.vagaro.com/prismandpinehairstudio" class="btn btn-primary btn-xl" target="_blank" rel="noopener noreferrer" id="booking-btn">
+              <i class="fa-regular fa-calendar-check icon-left"></i> Book an Appointment
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Hours Section -->
+    <section class="hours-section section-padding" id="hours">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Availability</span>
+          <h2 class="section-title">Business Hours</h2>
+          <p class="section-subtitle">Call, book online, or stop by during business hours if you have questions about services, pricing, or appointment availability.</p>
+        </div>
+
+        <div class="hours-container-grid">
+          <div class="hours-visual">
+            <img src="images/prism-pine-finished-style.jpg" alt="Finished beautiful hair style highlight at Prism & Pine" class="hours-img">
+            <div class="status-indicator-badge" id="status-indicator">
+              <span class="status-dot"></span>
+              <span class="status-text" id="status-text">Checking salon status...</span>
+            </div>
+          </div>
+          
+          <div class="hours-table-wrapper">
+            <table class="hours-table">
+              <thead>
+                <tr>
+                  <th>Day</th>
+                  <th>Hours</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-day="monday">
+                  <td>Monday</td>
+                  <td><span class="badge badge-closed">Closed</span></td>
+                </tr>
+                <tr data-day="tuesday">
+                  <td>Tuesday</td>
+                  <td>10:00 AM - 7:00 PM</td>
+                </tr>
+                <tr data-day="wednesday">
+                  <td>Wednesday</td>
+                  <td>10:00 AM - 7:00 PM</td>
+                </tr>
+                <tr data-day="thursday">
+                  <td>Thursday</td>
+                  <td>10:00 AM - 7:00 PM</td>
+                </tr>
+                <tr data-day="friday">
+                  <td>Friday</td>
+                  <td>10:00 AM - 6:00 PM</td>
+                </tr>
+                <tr data-day="saturday">
+                  <td>Saturday</td>
+                  <td>9:00 AM - 4:00 PM</td>
+                </tr>
+                <tr data-day="sunday">
+                  <td>Sunday</td>
+                  <td><span class="badge badge-closed">Closed</span></td>
+                </tr>
+              </tbody>
+            </table>
+            
+            <div class="holiday-note-box">
+              <div class="note-icon"><i class="fa-regular fa-calendar-days"></i></div>
+              <p class="note-text"><strong>Holiday Notice:</strong> Holiday hours may vary. Please call ahead before visiting around major holidays.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Location & Contact Section -->
+    <section class="contact-section section-padding" id="contact">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Contact Us</span>
+          <h2 class="section-title">Location & Contact</h2>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Info Details Column -->
+          <div class="contact-info-col">
+            <div class="contact-brand">
+              <h3>Prism & Pine Hair Studio</h3>
+            </div>
+            
+            <div class="contact-methods">
+              <!-- Address -->
+              <div class="contact-method-card">
+                <div class="method-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div class="method-details">
+                  <h4>Our Location</h4>
+                  <p>5704 Libbie Avenue<br>Richmond, VA 23226</p>
+                  <a href="https://www.google.com/search?q=Prism+%26+Pine+Hair+Studio+Richmond+VA" target="_blank" rel="noopener noreferrer" class="method-link" id="contact-directions-link">
+                    Get Directions <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
+                </div>
+              </div>
+              
+              <!-- Phone -->
+              <div class="contact-method-card">
+                <div class="method-icon"><i class="fa-solid fa-phone"></i></div>
+                <div class="method-details">
+                  <h4>Call Us</h4>
+                  <p>Speak to our front desk team</p>
+                  <a href="tel:+18045554381" class="method-link font-semibold" id="contact-phone-link">(804) 555-4381</a>
+                </div>
+              </div>
+              
+              <!-- Email -->
+              <div class="contact-method-card">
+                <div class="method-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div class="method-details">
+                  <h4>Email Us</h4>
+                  <p>For inquiries or general questions</p>
+                  <a href="mailto:hello@prismandpinehair.com" class="method-link font-semibold" id="contact-email-link">hello@prismandpinehair.com</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Horizontal Social Connect Buttons -->
+            <div class="contact-social-connect">
+              <div class="social-connect-list-row">
+                <!-- Vagaro -->
+                <a href="https://www.vagaro.com/prismandpinehairstudio" class="social-connect-btn-sm vagaro-btn" target="_blank" rel="noopener noreferrer" id="social-vagaro-btn" title="Book on Vagaro">
+                  <i class="fa-solid fa-calendar-check"></i>
+                </a>
+                
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/prismandpinehair" class="social-connect-btn-sm instagram-btn" target="_blank" rel="noopener noreferrer" id="social-instagram-btn" title="Follow @prismandpinehair">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+                
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/prismandpinehair" class="social-connect-btn-sm facebook-btn" target="_blank" rel="noopener noreferrer" id="social-facebook-btn" title="Visit Facebook Page">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Google Map Embed Column -->
+          <div class="contact-map-col">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3164.2965415707765!2d-77.5312389!3d37.5716186!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b113e617dbf77b%3A0xc3cf961d15c7e19d!2s5704%20Libbie%20Ave%2C%20Richmond%2C%20VA%2023226!5e0!3m2!1sen!2sus!4v1717088000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0; min-height: 400px; border-radius: 12px; box-shadow: var(--shadow-md);" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. Footer Section -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="#hero" class="footer-logo-link">
+            <span class="brand-name">Prism & Pine</span>
+          </a>
+          <p class="footer-tagline">Modern Cuts, Color, and Everyday Confidence.</p>
+          <div class="footer-social-icons">
+            <a href="https://www.instagram.com/prismandpinehair" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/prismandpinehair" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.google.com/search?q=Prism+%26+Pine+Hair+Studio+Richmond+VA" aria-label="Google Business Profile" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-google"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-links-col">
+          <h4>Navigation</h4>
+          <ul class="footer-nav-list">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#services">Services Menu</a></li>
+            <li><a href="#gallery">Salon Gallery</a></li>
+            <li><a href="#about">About Our Studio</a></li>
+            <li><a href="#booking">Book Appointment</a></li>
+            <li><a href="#hours">Opening Hours</a></li>
+            <li><a href="#contact">Location & Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-hours-col">
+          <h4>Studio Hours</h4>
+          <ul class="footer-hours-list">
+            <li><span>Mon:</span> <span>Closed</span></li>
+            <li><span>Tue - Thu:</span> <span>10:00 AM - 7:00 PM</span></li>
+            <li><span>Fri:</span> <span>10:00 AM - 6:00 PM</span></li>
+            <li><span>Sat:</span> <span>9:00 AM - 4:00 PM</span></li>
+            <li><span>Sun:</span> <span>Closed</span></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p class="copyright-text">&copy; 2026 Prism & Pine Hair Studio. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="lightbox-modal" id="lightbox-modal" role="dialog" aria-modal="true" aria-label="Image Lightbox">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close Lightbox">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous Image">&#10094;</button>
+    <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next Image">&#10095;</button>
+    <div class="lightbox-content">
+      <img src="" alt="" class="lightbox-img" id="lightbox-img">
+      <div class="lightbox-caption" id="lightbox-caption">
+        <span class="lightbox-category" id="lightbox-category"></span>
+        <h4 class="lightbox-title" id="lightbox-title"></h4>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="assets/index.js?v=12"></script>
+</body>
+</html>
