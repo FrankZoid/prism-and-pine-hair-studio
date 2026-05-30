@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Rounded corner tile in our brand Deep Pine green -->
+  <rect width="32" height="32" rx="8" fill="#1E3F30"/>
+  <!-- Clean geometric botanical shape in mint-green to represent "Pine" -->
+  <path d="M16 6 L23 17 H18 L24 25 H8 L14 17 H9 Z" fill="#E8F0EC"/>
+  <!-- Light-refracting central line representing "Prism" -->
+  <path d="M16 6 L16 25" stroke="#4E8C73" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
